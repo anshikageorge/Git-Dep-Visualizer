@@ -1,0 +1,5 @@
+{
+  "name": "GitHub Dependency Visualizer",
+  "description": "Visualize repository dependencies as an interactive graph using the GitHub API and D3.js.",
+  "requestFramePermissions": []
+}
